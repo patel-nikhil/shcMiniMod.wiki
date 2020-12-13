@@ -2,7 +2,7 @@ Welcome to the shcMiniMod wiki!
 
 ![Build exe with Pyinstaller](https://github.com/patel-nikhil/shcMiniMod/workflows/Build%20exe%20with%20Pyinstaller/badge.svg?branch=master)
 
-Latest build can be found ![here](https://github.com/patel-nikhil/shcMiniMod/actions?query=workflow%3A%22Build+exe+with+Pyinstaller%22), just follow the link, click on latest passing run, and scroll to bottom to retrieve the build.
+Latest build can be found [here](https://github.com/patel-nikhil/shcMiniMod/actions?query=workflow%3A%22Build+exe+with+Pyinstaller%22), just follow the link, click on latest passing run, and scroll to bottom to retrieve the build.
 
 Compatible with SHC v1.41-E, should work with other languages and both Steam and non-Steam installs.
 
